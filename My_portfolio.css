@@ -476,14 +476,18 @@ button{
     #About {
     padding: 40px 5%;
     text-align: center;
-}
+  }
 
-.About-content {
+ .About-content {
     width: 100%;
     margin: auto;
     text-align: center;
   }
   .Education-Container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .Skill-Container{
     grid-template-columns: 1fr;
     gap: 20px;
   }
